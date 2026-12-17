@@ -1,0 +1,5 @@
+mediapipe==1.4.0
+opencv-contrib-python==5.1.0.95
+pyobjc-framework-quartz==13.1
+pyzmq==27.3.0
+pyobjc-framework-avfoundation==13.1
